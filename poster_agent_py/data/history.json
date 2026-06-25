@@ -1,0 +1,59 @@
+[
+  {
+    "user_input": "萧山头马周三晚 meeting 海报",
+    "topic": "",
+    "style": "",
+    "copywriting": null,
+    "image_path": null,
+    "final_poster_path": null,
+    "qa_passed": false,
+    "qa_retry_count": 0,
+    "result": {
+      "success": false,
+      "final_poster_path": null,
+      "qa_passed": false,
+      "qa_retry_count": 0
+    },
+    "logs": [],
+    "id": "1a54504ec9f4",
+    "created_at": 1782395464
+  },
+  {
+    "user_input": "萧山头马周三晚 meeting 海报",
+    "topic": "",
+    "style": "",
+    "copywriting": null,
+    "image_path": null,
+    "final_poster_path": null,
+    "qa_passed": false,
+    "qa_retry_count": 0,
+    "result": {
+      "success": false,
+      "final_poster_path": null,
+      "qa_passed": false,
+      "qa_retry_count": 0
+    },
+    "logs": [],
+    "id": "70178405f2e6",
+    "created_at": 1782395398
+  },
+  {
+    "user_input": "萧山头马周三晚 meeting 海报",
+    "topic": "",
+    "style": "",
+    "copywriting": null,
+    "image_path": null,
+    "final_poster_path": null,
+    "qa_passed": false,
+    "qa_retry_count": 0,
+    "result": {
+      "success": false,
+      "final_poster_path": null,
+      "qa_passed": false,
+      "qa_retry_count": 0
+    },
+    "logs": [],
+    "id": "da69c8bb602f",
+    "created_at": 1782395290
+  }
+]

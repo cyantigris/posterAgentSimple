@@ -15,6 +15,25 @@
       "qa_retry_count": 0
     },
     "logs": [],
+    "id": "93d58e086934",
+    "created_at": 1782398379
+  },
+  {
+    "user_input": "萧山头马周三晚 meeting 海报",
+    "topic": "",
+    "style": "",
+    "copywriting": null,
+    "image_path": null,
+    "final_poster_path": null,
+    "qa_passed": false,
+    "qa_retry_count": 0,
+    "result": {
+      "success": false,
+      "final_poster_path": null,
+      "qa_passed": false,
+      "qa_retry_count": 0
+    },
+    "logs": [],
     "id": "47561fcb75b0",
     "created_at": 1782397284
   },
